@@ -27,14 +27,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisbw8&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</div>
-
----
-
 ### 📫 Vamos nos conectar?
 
 <p align="left">
