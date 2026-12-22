@@ -1,29 +1,14 @@
 <div align="center">
-  <img src="./assets/Bannerpixel.png" width="100%" alt="Banner pixel art do Luis" />
+  <img src="./assets/Bannerpixel.png" width="100%" alt="Banner pixel art começo" />
 </div>
 
 <br/>
 
+<div align="center">
+  <img src="./assets/MinhaFerramentas" width="100%" alt="Banner pixel art Minhas ferramentas" />
+</div>
 
-### 🚀 Tecnologias e ferramentas
-
-**Desenvolvimento Web**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,nodejs,tailwind" />
-</p>
-
-**Outras linguagens e tecnologias**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,mysql,mongodb" />
-</p>
-
-**Ferramentas e ambiente**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
-</p>
+<br/>
 
 ---
 
