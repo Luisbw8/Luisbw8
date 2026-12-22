@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/MinhaFerramentas" width="100%" alt="Banner pixel art Minhas ferramentas" />
+  <img src="./assets/MinhaFerramentas.png" width="100%" alt="Banner pixel art Minhas ferramentas" />
 </div>
 
 <br/>
